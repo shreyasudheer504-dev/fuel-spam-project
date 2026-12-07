@@ -1,130 +1,130 @@
-⛽ Fuel Spam Detection Using Machine Learning
+# Fuel Spam Detection Using Machine Learning
 
 Fuel Spam Detection is a Machine Learning system that identifies abnormal fuel consumption in vehicles to detect misuse, theft, or fraudulent fuel records.
 
-📌 Problem Statement
+# Problem Statement
 
 Fuel misuse and theft cause financial losses, inefficiency, and environmental impact. Manual monitoring is slow and unreliable. This system automates detection using ML models.
 
-🎯 Objectives
+# Objectives
 
-Detect abnormal fuel usage automatically
+-Detect abnormal fuel usage automatically
 
-Identify mileage drops
+-Identify mileage drops
 
-Reduce manual monitoring
+-Reduce manual monitoring
 
-Improve detection accuracy
+-Improve detection accuracy
 
-💡 Motivation
+# Motivation
 
-Rising fuel prices
+-Rising fuel prices
 
-Increasing fuel theft
+-Increasing fuel theft
 
-Need for automation
+-Need for automation
 
-Environmental concerns
+-Environmental concerns
 
-📊 Dataset Overview
+# Dataset Overview
 
-Synthetic vehicle fuel dataset
+-Synthetic vehicle fuel dataset
 
-12,450 records
+-12,450 records
 
-Structured and balanced
+-Structured and balanced
 
-Used for training & testing
+-Used for training & testing
 
-🧾 Dataset Attributes
+# Dataset Attributes
 
-Feature Description
+-Feature Description
 
-Vehicle ID - Unique vehicle identifier
+-Vehicle ID - Unique vehicle identifier
 
-Fuel Type - Petrol / Diesel / CNG / Electric
+-Fuel Type - Petrol / Diesel / CNG / Electric
 
-Fuel Consumed - Fuel used in liters
+-Fuel Consumed - Fuel used in liters
 
-Distance Travelled - Distance covered in km
+-Distance Travelled - Distance covered in km
 
-⚙️ Feature Engineering
+# Feature Engineering
 
-Mileage = Distance Travelled ÷ Fuel Consumed
+-Mileage = Distance Travelled ÷ Fuel Consumed
 
-Average Mileage per vehicle
+-Average Mileage per vehicle
 
-Current Mileage
+-Current Mileage
 
-Deviation from normal mileage
+-Deviation from normal mileage
 
-Threshold (80% of average mileage)
+-Threshold (80% of average mileage)
 
-Mileage Drop detection
+-Mileage Drop detection
 
-🧹 Data Preprocessing
+# Data Preprocessing
 
-Removed noise
+-Removed noise
 
-Handled missing values
+-Handled missing values
 
-Encoded fuel types
+-Encoded fuel types
 
-Balanced dataset maintained
+-Balanced dataset maintained
 
-🤖 ML Models Used
+# ML Models Used
 
-Logistic Regression
+-Logistic Regression
 
-Decision Tree
+-Decision Tree
 
-Random Forest
+-Random Forest
 
-Support Vector Machine
+-Support Vector Machine
 
-Final Model: Logistic Regression
+-Final Model: Logistic Regression
 
-Accuracy Achieved: 99.2%
+-Accuracy Achieved: 99.2%
 
-📈 Evaluation Metrics
+# Evaluation Metrics
 
-Accuracy
+-Accuracy
 
-Precision
+-Precision
 
-Recall
+-Recall
 
-F1 Score
+-F1 Score
 
-Confusion Matrix
+-Confusion Matrix
 
-✅ Conclusion
+# Conclusion
 
 Mileage drop is a strong indicator of fuel misuse. Machine learning improves accuracy and reliability of detection.
 
-🔮 Future Scope
+# Future Scope
 
-Real-time vehicle data
+-Real-time vehicle data
 
-IoT fuel sensors
+-IoT fuel sensors
 
-Monitoring dashboard
+-Monitoring dashboard
 
-Mobile/Web application
+-Mobile/Web application
 
-👥 Team Members
+# Team Members
 
-Lakshmi Priya P V
+-Shreya Sudheer U
 
-Shreya
+-Lakshmi Priya P V
 
-Salmanul Faris
+-Salmanul Faris
 
-Malavika
+-Malavika
 
-Ananadhakrishnan
+-Ananadhakrishnan
 
-▶ How to Run the Project
+# How to Run the Project
 
 Install dependencies
 pip install -r requirements.txt

@@ -2,11 +2,11 @@
 
 Fuel Spam Detection is a Machine Learning system that identifies abnormal fuel consumption in vehicles to detect misuse, theft, or fraudulent fuel records.
 
-# Problem Statement
+## Problem Statement
 
 Fuel misuse and theft cause financial losses, inefficiency, and environmental impact. Manual monitoring is slow and unreliable. This system automates detection using ML models.
 
-# Objectives
+## Objectives
 
 -Detect abnormal fuel usage automatically
 
@@ -16,7 +16,7 @@ Fuel misuse and theft cause financial losses, inefficiency, and environmental im
 
 -Improve detection accuracy
 
-# Motivation
+## Motivation
 
 -Rising fuel prices
 
@@ -26,7 +26,7 @@ Fuel misuse and theft cause financial losses, inefficiency, and environmental im
 
 -Environmental concerns
 
-# Dataset Overview
+## Dataset Overview
 
 -Synthetic vehicle fuel dataset
 
@@ -36,7 +36,7 @@ Fuel misuse and theft cause financial losses, inefficiency, and environmental im
 
 -Used for training & testing
 
-# Dataset Attributes
+## Dataset Attributes
 
 -Feature Description
 
@@ -48,7 +48,7 @@ Fuel misuse and theft cause financial losses, inefficiency, and environmental im
 
 -Distance Travelled - Distance covered in km
 
-# Feature Engineering
+## Feature Engineering
 
 -Mileage = Distance Travelled ÷ Fuel Consumed
 
@@ -62,7 +62,7 @@ Fuel misuse and theft cause financial losses, inefficiency, and environmental im
 
 -Mileage Drop detection
 
-# Data Preprocessing
+## Data Preprocessing
 
 -Removed noise
 
@@ -72,7 +72,7 @@ Fuel misuse and theft cause financial losses, inefficiency, and environmental im
 
 -Balanced dataset maintained
 
-# ML Models Used
+## ML Models Used
 
 -Logistic Regression
 
@@ -86,7 +86,7 @@ Fuel misuse and theft cause financial losses, inefficiency, and environmental im
 
 -Accuracy Achieved: 99.2%
 
-# Evaluation Metrics
+## Evaluation Metrics
 
 -Accuracy
 
@@ -98,11 +98,11 @@ Fuel misuse and theft cause financial losses, inefficiency, and environmental im
 
 -Confusion Matrix
 
-# Conclusion
+## Conclusion
 
 Mileage drop is a strong indicator of fuel misuse. Machine learning improves accuracy and reliability of detection.
 
-# Future Scope
+## Future Scope
 
 -Real-time vehicle data
 
@@ -112,7 +112,7 @@ Mileage drop is a strong indicator of fuel misuse. Machine learning improves acc
 
 -Mobile/Web application
 
-# Team Members
+## Team Members
 
 -Shreya Sudheer U
 
@@ -124,7 +124,7 @@ Mileage drop is a strong indicator of fuel misuse. Machine learning improves acc
 
 -Ananadhakrishnan
 
-# How to Run the Project
+## How to Run the Project
 
 Install dependencies
 pip install -r requirements.txt
@@ -134,4 +134,10 @@ python app.py
 
 Open browser and access
 http://127.0.0.1:5000/
+
+## **Connect With Me**
+
+- LinkedIn: https://www.linkedin.com/in/shreya-sudheer-7641b9345/
+- GitHub: https://github.com/shreyasudheer504-dev
+
 
